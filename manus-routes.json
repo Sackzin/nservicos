@@ -1,0 +1,112 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "N. Serviços | Dedetizadora em Tubarão-SC"
+    },
+    {
+      "path": "/servicos/manejo-integrado-de-pragas/",
+      "title": "Manejo integrado de pragas | N. Serviços"
+    },
+    {
+      "path": "/servicos/desinsetizacao/",
+      "title": "Desinsetização | N. Serviços"
+    },
+    {
+      "path": "/servicos/desratizacao/",
+      "title": "Desratização | N. Serviços"
+    },
+    {
+      "path": "/servicos/prevencao-passaros-morcegos/",
+      "title": "Prevenção contra acesso de pássaros e morcegos | N. Serviços"
+    },
+    {
+      "path": "/servicos/cupins-e-brocas/",
+      "title": "Cupins e brocas | N. Serviços"
+    },
+    {
+      "path": "/servicos/baratas/",
+      "title": "Baratas | N. Serviços"
+    },
+    {
+      "path": "/servicos/pulgas-e-carrapatos/",
+      "title": "Pulgas e carrapatos | N. Serviços"
+    },
+    {
+      "path": "/servicos/aranhas-e-escorpioes/",
+      "title": "Aranhas e escorpiões | N. Serviços"
+    },
+    {
+      "path": "/servicos/tracas/",
+      "title": "Traças | N. Serviços"
+    },
+    {
+      "path": "/servicos/limpeza-caixas-dagua/",
+      "title": "Limpeza e desinfecção de caixas d’água | N. Serviços"
+    },
+    {
+      "path": "/servicos/limpeza-ar-condicionado/",
+      "title": "Limpeza e desinfecção de ar-condicionado | N. Serviços"
+    },
+    {
+      "path": "/servicos/sanitizacao-de-ambientes/",
+      "title": "Sanitização de ambientes | N. Serviços"
+    },
+    {
+      "path": "/pragas/aranhas/",
+      "title": "Aranhas: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/baratas/",
+      "title": "Baratas: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/cupins-e-brocas/",
+      "title": "Cupins e brocas: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/escorpioes/",
+      "title": "Escorpiões: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/formigas/",
+      "title": "Formigas: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/moscas/",
+      "title": "Moscas: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/mosquitos/",
+      "title": "Mosquitos: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/pulgas/",
+      "title": "Pulgas: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/ratos/",
+      "title": "Ratos: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/pragas/tracas/",
+      "title": "Traças: sinais e orientação | N. Serviços"
+    },
+    {
+      "path": "/quem-somos/",
+      "title": "Quem somos | N. Serviços"
+    },
+    {
+      "path": "/contato/",
+      "title": "Contato | N. Serviços"
+    },
+    {
+      "path": "/franquia/",
+      "title": "Seja um franqueado | N. Serviços"
+    },
+    {
+      "path": "/politica-de-privacidade/",
+      "title": "Política de privacidade | N. Serviços"
+    }
+  ]
+}
